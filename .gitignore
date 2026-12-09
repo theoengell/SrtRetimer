@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Local backup of the script
+*.bak
+
+# IDE / OS
+.vscode/
+.idea/
+*.user
+Thumbs.db
+Desktop.ini
